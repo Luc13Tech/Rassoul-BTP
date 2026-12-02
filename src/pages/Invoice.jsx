@@ -6,6 +6,7 @@ import { postPublic } from '../lib/api.js';
 import { formatMoney, formatNumber, formatDate } from '../lib/format.js';
 import Icon from '../components/Icon.jsx';
 import { PageHero, Field } from '../components/ui.jsx';
+import { invoiceLabels } from '../lib/invoiceLabels.js';
 
 let uid = 0;
 const newLine = () => ({ id: ++uid, description: '', quantity: '1', unitPrice: '' });
@@ -82,29 +83,7 @@ export default function Invoice() {
     }
   };
 
-  const labels = {
-    title: lang === 'en' ? 'Invoice' : 'Facture',
-    number: t('invoice.number'),
-    emission: t('invoice.emission'),
-    due: t('invoice.due'),
-    billedTo: t('invoice.billedTo'),
-    object: lang === 'en' ? 'Subject' : 'Objet',
-    description: t('invoice.description'),
-    quantity: lang === 'en' ? 'Qty' : 'Qté',
-    unitPrice: lang === 'en' ? 'Unit price' : 'P.U. HT',
-    total: t('invoice.total'),
-    subtotal: t('invoice.subtotal'),
-    tva: t('invoice.tva'),
-    totalTtc: t('invoice.totalTtc'),
-    inWords: t('invoice.inWords'),
-    terms: t('invoice.terms'),
-    paymentMethods: t('invoice.paymentMethods'),
-    bank: t('invoice.bank'),
-    mobileMoney: t('invoice.mobileMoney'),
-    phone: t('contact.phone'),
-    email: t('common.email'),
-    page: 'Page',
-  };
+  const labels = invoiceLabels(t, lang);
 
   const downloadPdf = async () => {
     if (!invoice) return;

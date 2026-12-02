@@ -292,6 +292,9 @@ const DICT = {
   },
 };
 
+/** Traduction hors composant (ex. libellés du PDF dans l'administration) */
+export const translate = (lang) => (key) => DICT[lang]?.[key] ?? DICT.fr[key] ?? key;
+
 const LangCtx = createContext(null);
 const STORE_KEY = 'rbtp-lang';
 

@@ -13,6 +13,17 @@ Tout le contenu (textes, vidéo d'accueil, services, formations, réalisations, 
 - **Facture** : génération ouverte à tous, numérotée par le serveur (`FACT-2026-0001`), montants recalculés côté serveur, montant en lettres, aperçu, **PDF A4 avec le logo** et impression.
 - Français / anglais (bouton FR/EN, `?lang=en`), SEO (titres, descriptions, Open Graph, hreflang, données structurées, sitemap), application installable (PWA), bouton WhatsApp.
 
+## Administration — `/secret`
+
+Accessible uniquement par l'adresse **https://rassoul-btp-services.com/secret** (aucun lien sur le site, non indexée, code chargé seulement sur cette adresse).
+
+- Connexion, mot de passe provisoire à changer à la première connexion, session de 8 h, verrouillage après 5 échecs
+- **Demandes** (inscriptions, devis, messages) : filtres, statut, notes internes, réponse WhatsApp / e-mail / appel, export Excel
+- **Factures** : liste, recherche, total émis, PDF, annulation motivée
+- **Contenu** : accueil & vidéo (verticale / horizontale), services, formations, réalisations, catégories, partenaires, à propos, titres et textes — chaque texte en français et en anglais, photos et vidéos multiples envoyées directement à Cloudinary
+- **Réglages** : coordonnées (WhatsApp, e-mail de réception…), réglages de facture (logo, RC/NINEA, TVA, préfixe, paiement), référencement
+- **Médiathèque**, **administrateurs** (super-administrateur / éditeur) et **journal d'activité**
+
 ## Développement
 
 ```bash
@@ -28,7 +39,7 @@ npm run build      # dossier dist/
 2. Aucune variable nécessaire : `/api/*` est relayé vers Render par `vercel.json` (même domaine → cookies de l'administration compatibles avec tous les navigateurs).
 3. Domaines : `rassoul-btp-services.com` et `www.rassoul-btp-services.com`.
 4. `vercel.json` gère le relais de l'API, les routes du site, le sitemap (servi par l'API) et les en-têtes de cache et de sécurité.
-5. Administration : `https://rassoul-btp-services.com/admin` (aucun lien sur le site, non indexée).
+5. Administration : `https://rassoul-btp-services.com/secret` (aucun lien sur le site, non indexée).
 
 ## Structure
 
@@ -45,6 +56,7 @@ src/
   lib/                     routeur, langues, API, données du site, SEO, formulaires, PDF facture
   components/              en-tête, pied de page, vidéo d'accueil, cartes, formulaires, icônes
   pages/                   Accueil, À propos, Services, Formations, Réalisations, Partenaires, Facture, Contact, 404
+  admin/                   administration (/secret) : connexion, pages, formulaires, envoi Cloudinary, styles
   styles/                  charte « Brique & Lumière » (Times New Roman, brun terre, orange chantier, ivoire)
   data/fallback.json       copie de secours du contenu
 legacy/index-v1.html       ancienne version du site (conservée pour référence, non publiée)

@@ -7,6 +7,7 @@ import Header from './components/Header.jsx';
 import Footer from './components/Footer.jsx';
 import { WhatsAppFloat } from './components/ui.jsx';
 import Home from './pages/Home.jsx';
+import { ADMIN_BASE } from './admin/config.js';
 
 const About = lazy(() => import('./pages/About.jsx'));
 const Services = lazy(() => import('./pages/Services.jsx'));
@@ -19,6 +20,8 @@ const Partners = lazy(() => import('./pages/Partners.jsx'));
 const Invoice = lazy(() => import('./pages/Invoice.jsx'));
 const Contact = lazy(() => import('./pages/Contact.jsx'));
 const NotFound = lazy(() => import('./pages/NotFound.jsx'));
+// Administration : chargée uniquement sur /secret, jamais pour les visiteurs du site
+const AdminApp = lazy(() => import('./admin/AdminApp.jsx'));
 
 const ROUTES = [
   ['/', Home],
@@ -51,25 +54,43 @@ function PageLoader() {
   );
 }
 
-export default function App() {
+function PublicSite() {
   useEffect(() => initReveal(), []);
   return (
+    <LangProvider>
+      <SiteProvider>
+        <a href="#contenu" className="skip-link">
+          Aller au contenu
+        </a>
+        <Header />
+        <main id="contenu">
+          <Suspense fallback={<PageLoader />}>
+            <Routes />
+          </Suspense>
+        </main>
+        <Footer />
+        <WhatsAppFloat />
+      </SiteProvider>
+    </LangProvider>
+  );
+}
+
+function Shell() {
+  const { path } = useRouter();
+  if (path === ADMIN_BASE || path.startsWith(`${ADMIN_BASE}/`)) {
+    return (
+      <Suspense fallback={<PageLoader />}>
+        <AdminApp />
+      </Suspense>
+    );
+  }
+  return <PublicSite />;
+}
+
+export default function App() {
+  return (
     <RouterProvider>
-      <LangProvider>
-        <SiteProvider>
-          <a href="#contenu" className="skip-link">
-            Aller au contenu
-          </a>
-          <Header />
-          <main id="contenu">
-            <Suspense fallback={<PageLoader />}>
-              <Routes />
-            </Suspense>
-          </main>
-          <Footer />
-          <WhatsAppFloat />
-        </SiteProvider>
-      </LangProvider>
+      <Shell />
     </RouterProvider>
   );
 }
