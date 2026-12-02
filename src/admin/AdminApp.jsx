@@ -1,7 +1,7 @@
 import { useCallback, useEffect, useState } from 'react';
 import Icon from '../components/Icon.jsx';
 import { Link, useRouter } from '../lib/router.jsx';
-import { get, post, onUnauthorized } from './api.js';
+import { get, post, onUnauthorized, setToken } from './api.js';
 import { ADMIN_BASE } from './config.js';
 import { ToastProvider, ConfirmProvider, Spinner, Empty } from './kit.jsx';
 import { COLLECTIONS, SETTINGS_PAGES } from './schemas.js';
@@ -86,6 +86,7 @@ export default function AdminApp() {
     } catch {
       /* déjà déconnecté */
     }
+    setToken('');
     setAdmin(null);
   }, []);
 
@@ -186,7 +187,7 @@ function AdminRoutes({ sub, admin, setAdmin }) {
   if (first === 'factures') return <Invoices />;
   if (first === 'medias') return <MediaLibrary />;
   if (first === 'settings') return <SettingsPage section={second} />;
-  if (first === 'compte') return <Account admin={admin} onUpdated={setAdmin} onLogout={() => setAdmin(null)} />;
+  if (first === 'compte') return <Account admin={admin} onUpdated={setAdmin} onLogout={() => { setToken(''); setAdmin(null); }} />;
   if (first === 'admins' && admin.role === 'superadmin') return <Admins me={admin} />;
   if (first === 'journal' && admin.role === 'superadmin') return <Logs />;
   if (COLLECTIONS[first]) return <Collection kind={first} id={second} />;

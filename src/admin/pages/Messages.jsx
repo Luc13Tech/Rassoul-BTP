@@ -2,7 +2,7 @@ import { useCallback, useEffect, useState } from 'react';
 import Icon from '../../components/Icon.jsx';
 import { useRouter } from '../../lib/router.jsx';
 import { whatsappLink, telLink } from '../../lib/format.js';
-import { get, patch, del, errorText, AdminError } from '../api.js';
+import { get, patch, del, errorText, AdminError, authHeaders } from '../api.js';
 import { API_URL } from '../../lib/api.js';
 import { ADMIN_BASE } from '../config.js';
 import { PageHead, Spinner, Badge, Empty, Modal, Pagination, useToast, useConfirm, fmtDateTime } from '../kit.jsx';
@@ -97,7 +97,7 @@ export default function Messages() {
     if (type) p.set('type', type);
     if (status) p.set('status', status);
     try {
-      const res = await fetch(`${API_URL}/api/admin/messages/export.csv?${p}`, { credentials: 'include', headers: { 'X-Requested-With': 'XMLHttpRequest' } });
+      const res = await fetch(`${API_URL}/api/admin/messages/export.csv?${p}`, { credentials: 'include', headers: authHeaders() });
       if (!res.ok) throw new AdminError(res.status, 'Export impossible.');
       const blob = await res.blob();
       const a = document.createElement('a');

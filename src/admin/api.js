@@ -8,6 +8,26 @@ export class AdminError extends Error {
   }
 }
 
+/* ─── Jeton de session (secours si le cookie n'est pas transmis) ─── */
+const TOKEN_KEY = 'rbtp-admin-token';
+let token = '';
+try {
+  token = sessionStorage.getItem(TOKEN_KEY) || '';
+} catch {
+  /* stockage indisponible */
+}
+export function setToken(t) {
+  token = t || '';
+  try {
+    if (token) sessionStorage.setItem(TOKEN_KEY, token);
+    else sessionStorage.removeItem(TOKEN_KEY);
+  } catch {
+    /* stockage indisponible */
+  }
+}
+
+export const authHeaders = () => ({ 'X-Requested-With': 'XMLHttpRequest', ...(token ? { Authorization: `Bearer ${token}` } : {}) });
+
 /** Écouteurs prévenus quand la session expire (401) */
 const listeners = new Set();
 export const onUnauthorized = (fn) => {
@@ -27,6 +47,7 @@ export async function api(path, { method = 'GET', body, signal } = {}) {
       credentials: 'include',
       headers: {
         'X-Requested-With': 'XMLHttpRequest',
+        ...(token ? { Authorization: `Bearer ${token}` } : {}),
         ...(body !== undefined ? { 'Content-Type': 'application/json' } : {}),
       },
       body: body !== undefined ? JSON.stringify(body) : undefined,
@@ -37,8 +58,18 @@ export async function api(path, { method = 'GET', body, signal } = {}) {
     throw new AdminError(0, 'Serveur injoignable. Il se réveille peut-être (jusqu’à une minute) : réessayez.');
   }
   const data = await res.json().catch(() => ({}));
-  if (res.status === 401 && !path.startsWith('/auth/login')) listeners.forEach((fn) => fn());
-  if (!res.ok) throw new AdminError(res.status, data.error || `Erreur ${res.status}`, data.details);
+  if (data.token) setToken(data.token);
+  if (res.status === 401 && !path.startsWith('/auth/login')) {
+    setToken('');
+    listeners.forEach((fn) => fn());
+  }
+  if (!res.ok) {
+    const waking = [502, 503, 504].includes(res.status);
+    const msg = waking
+      ? 'Le serveur est en train de se réveiller (jusqu’à une minute). Réessayez dans un instant.'
+      : data.error || `Erreur ${res.status}`;
+    throw new AdminError(res.status, `${msg} [${res.status}]`, data.details);
+  }
   return data;
 }
 
