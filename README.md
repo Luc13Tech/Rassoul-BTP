@@ -2,7 +2,7 @@
 
 Site public bilingue (français / anglais) de **RASSOUL BTP Services** — *La lumière dans la construction* — hébergé sur Vercel à l'adresse **https://rassoul-btp-services.com**.
 
-Tout le contenu (textes, vidéo d'accueil, services, formations, réalisations, partenaires, coordonnées, réglages de facture, SEO) vient de l'API [`Backend-Rassoul-BTP`](https://github.com/Luc13Tech/Backend-Rassoul-BTP) (`https://api.rassoul-btp-services.com`) et se modifie depuis l'administration. Si l'API est momentanément injoignable, le site affiche automatiquement une copie de secours intégrée (`src/data/fallback.json`).
+Tout le contenu (textes, vidéo d'accueil, services, formations, réalisations, partenaires, coordonnées, réglages de facture, SEO) vient de l'API [`Backend-Rassoul-BTP`](https://github.com/Luc13Tech/Backend-Rassoul-BTP) hébergée sur Render (`https://backend-rassoul-btp.onrender.com`), relayée par Vercel sous `rassoul-btp-services.com/api` et se modifie depuis l'administration. Si l'API est momentanément injoignable, le site affiche automatiquement une copie de secours intégrée (`src/data/fallback.json`).
 
 ## Fonctionnalités
 
@@ -25,9 +25,10 @@ npm run build      # dossier dist/
 ## Déploiement sur Vercel
 
 1. Importer le dépôt `Luc13Tech/Rassoul-BTP` (branche `main`) — Vercel détecte Vite.
-2. Variable d'environnement : `VITE_API_URL = https://api.rassoul-btp-services.com`
+2. Aucune variable nécessaire : `/api/*` est relayé vers Render par `vercel.json` (même domaine → cookies de l'administration compatibles avec tous les navigateurs).
 3. Domaines : `rassoul-btp-services.com` et `www.rassoul-btp-services.com`.
-4. `vercel.json` gère les routes du site, le sitemap (servi par l'API) et les en-têtes de cache et de sécurité.
+4. `vercel.json` gère le relais de l'API, les routes du site, le sitemap (servi par l'API) et les en-têtes de cache et de sécurité.
+5. Administration : `https://rassoul-btp-services.com/admin` (aucun lien sur le site, non indexée).
 
 ## Structure
 

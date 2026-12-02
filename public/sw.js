@@ -1,6 +1,6 @@
 /* Service worker RASSOUL BTP Services
  * Incrémenter CACHE_VERSION à chaque livraison pour forcer la mise à jour. */
-const CACHE_VERSION = 'rbtp-v2.0.0';
+const CACHE_VERSION = 'rbtp-v2.0.1';
 const STATIC_CACHE = `${CACHE_VERSION}-static`;
 const RUNTIME_CACHE = `${CACHE_VERSION}-runtime`;
 
@@ -34,8 +34,14 @@ self.addEventListener('fetch', (event) => {
   if (request.method !== 'GET') return;
   const url = new URL(request.url);
 
-  // API, vidéos (requêtes partielles) et domaines tiers : toujours le réseau
-  if (url.origin !== self.location.origin || url.pathname.startsWith('/videos/') || request.headers.has('range')) return;
+  // API, administration, vidéos (requêtes partielles) et domaines tiers : toujours le réseau
+  if (
+    url.origin !== self.location.origin ||
+    url.pathname.startsWith('/api/') ||
+    url.pathname.startsWith('/admin') ||
+    url.pathname.startsWith('/videos/') ||
+    request.headers.has('range')
+  ) return;
 
   // Pages : réseau d'abord, page d'accueil en cache si hors connexion
   if (request.mode === 'navigate') {

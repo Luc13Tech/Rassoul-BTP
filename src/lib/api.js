@@ -1,4 +1,9 @@
-export const API_URL = (import.meta.env.VITE_API_URL || 'https://api.rassoul-btp-services.com').replace(/\/$/, '');
+/**
+ * Par défaut, l'API est appelée sur le même domaine que le site (/api/…) :
+ * Vercel la relaie vers Render (voir vercel.json). Les cookies de l'administration
+ * restent ainsi « premier partie » (compatibles Safari / iPhone) et aucun CORS n'est nécessaire.
+ */
+export const API_URL = (import.meta.env.VITE_API_URL || '').replace(/\/$/, '');
 
 export class ApiError extends Error {
   constructor(status, message, details) {
