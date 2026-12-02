@@ -1,0 +1,1751 @@
+{
+ "settings": {
+  "key": "main",
+  "company": {
+   "name": "RASSOUL BTP Services",
+   "shortName": "RASSOUL BTP",
+   "slogan": {
+    "fr": "La lumière dans la construction",
+    "en": "The light in construction"
+   },
+   "logo": {
+    "url": "/brand/logo-rassoul-btp.png",
+    "publicId": "",
+    "resourceType": "image",
+    "alt": {
+     "fr": "Logo RASSOUL BTP Services",
+     "en": "RASSOUL BTP Services logo"
+    }
+   },
+   "rc": "SN DKR 2022 B 40967",
+   "ninea": "009871543",
+   "address": {
+    "fr": "Liberté 6 Extension – Dakar (Sénégal)",
+    "en": "Liberté 6 Extension – Dakar (Senegal)"
+   },
+   "city": "Dakar",
+   "country": {
+    "fr": "Sénégal",
+    "en": "Senegal"
+   },
+   "phone": "+221 77 439 74 27",
+   "whatsapp": "221774397427",
+   "emailPublic": "contact@rassoul-btp-services.com",
+   "emailInbox": "rassoulbtpservice@gmail.com",
+   "hours": {
+    "fr": "Lun - Ven : 8h00 - 17h00\nSamedi : 9h00 - 13h00",
+    "en": "Mon - Fri: 8:00 am - 5:00 pm\nSaturday: 9:00 am - 1:00 pm"
+   },
+   "socials": {
+    "facebook": "https://www.facebook.com/Papeseck1231/Rassoul-BTP",
+    "linkedin": "https://www.linkedin.com/in/mamadou-seck-30598518a"
+   }
+  },
+  "hero": {
+   "eyebrow": {
+    "fr": "RASSOUL BTP Services",
+    "en": "RASSOUL BTP Services"
+   },
+   "title": {
+    "fr": "RASSOUL BTP Services",
+    "en": "RASSOUL BTP Services"
+   },
+   "subtitle": {
+    "fr": "La lumière dans la construction",
+    "en": "The light in construction"
+   },
+   "text": {
+    "fr": "Fort de 5 ans d'expertise dans le domaine de la construction, nous sommes spécialistes en rénovation, béton armé et formation aux logiciels de conception architecturale pour former la prochaine génération de professionnels du BTP.",
+    "en": "With 5 years of expertise in construction, we specialise in renovation, reinforced concrete and training in architectural design software to prepare the next generation of building and public works professionals."
+   },
+   "videoPortrait": {
+    "url": "/videos/hero-portrait.mp4",
+    "publicId": "",
+    "resourceType": "video"
+   },
+   "videoLandscape": {
+    "url": "/videos/hero-landscape.mp4",
+    "publicId": "",
+    "resourceType": "video"
+   },
+   "poster": {
+    "url": "/videos/hero-poster.jpg",
+    "publicId": "",
+    "resourceType": "image"
+   },
+   "overlayOpacity": 0.55,
+   "ctaPrimary": {
+    "label": {
+     "fr": "Demander un devis",
+     "en": "Request a quote"
+    },
+    "link": "/contact?type=devis"
+   },
+   "ctaSecondary": {
+    "label": {
+     "fr": "Découvrir nos formations",
+     "en": "Discover our training courses"
+    },
+    "link": "/formations"
+   }
+  },
+  "about": {
+   "heading": {
+    "title": {
+     "fr": "À propos de nous",
+     "en": "About us"
+    },
+    "subtitle": {
+     "fr": "Découvrez notre entreprise et notre passion pour la construction",
+     "en": "Discover our company and our passion for construction"
+    }
+   },
+   "title": {
+    "fr": "Notre expertise au service de vos projets",
+    "en": "Our expertise at the service of your projects"
+   },
+   "body": {
+    "fr": "RASSOUL BTP est une entreprise spécialisée dans le domaine du Bâtiment et des Travaux Publics avec 5 ans d'expérience dans le secteur. Avec une expertise solide et une équipe de professionnels qualifiés, nous réalisons des projets de construction, de rénovation, de béton armé et d'aménagement de haute qualité.",
+    "en": "RASSOUL BTP is a company specialising in building and public works, with 5 years of experience in the sector. With solid expertise and a team of qualified professionals, we deliver high-quality construction, renovation, reinforced concrete and development projects."
+   },
+   "sloganText": {
+    "fr": "Notre slogan « La lumière dans la construction » reflète notre engagement à éclairer chaque projet avec innovation, précision et expertise. Nous croyons en la puissance de la lumière pour révéler la beauté et la fonctionnalité des espaces que nous créons.",
+    "en": "Our slogan, “The light in construction”, reflects our commitment to bringing innovation, precision and expertise to every project. We believe in the power of light to reveal the beauty and functionality of the spaces we create."
+   },
+   "extra": {
+    "fr": "En plus de nos services de construction, nous proposons des formations spécialisées aux logiciels de conception architecturale pour former la prochaine génération de professionnels du BTP.",
+    "en": "In addition to our construction services, we offer specialised training in architectural design software to prepare the next generation of building and public works professionals."
+   },
+   "images": [
+    {
+     "url": "https://images.unsplash.com/photo-1581291518857-4e27b48ff24e?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80",
+     "publicId": "",
+     "resourceType": "image",
+     "alt": {
+      "fr": "Session de formation AutoCAD",
+      "en": "AutoCAD training session"
+     }
+    },
+    {
+     "url": "https://images.unsplash.com/photo-1503387762-592deb58ef4e?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80",
+     "publicId": "",
+     "resourceType": "image",
+     "alt": {
+      "fr": "Conception architecturale",
+      "en": "Architectural design"
+     }
+    },
+    {
+     "url": "https://images.unsplash.com/photo-1503387837-b154d5074bd2?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80",
+     "publicId": "",
+     "resourceType": "image",
+     "alt": {
+      "fr": "Projet architectural",
+      "en": "Architectural project"
+     }
+    },
+    {
+     "url": "https://images.unsplash.com/photo-1581094794329-c8112a89af12?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80",
+     "publicId": "",
+     "resourceType": "image",
+     "alt": {
+      "fr": "Modélisation 3D architecturale",
+      "en": "Architectural 3D modelling"
+     }
+    }
+   ]
+  },
+  "stats": [
+   {
+    "value": 1500,
+    "suffix": "",
+    "label": {
+     "fr": "Projets réalisés",
+     "en": "Completed projects"
+    },
+    "icon": "building"
+   },
+   {
+    "value": 570,
+    "suffix": "",
+    "label": {
+     "fr": "Clients satisfaits",
+     "en": "Satisfied clients"
+    },
+    "icon": "users"
+   },
+   {
+    "value": 5,
+    "suffix": "",
+    "label": {
+     "fr": "Années d'expérience",
+     "en": "Years of experience"
+    },
+    "icon": "award"
+   }
+  ],
+  "sections": {
+   "services": {
+    "title": {
+     "fr": "Nos Services",
+     "en": "Our Services"
+    },
+    "subtitle": {
+     "fr": "Des solutions complètes pour tous vos projets de construction",
+     "en": "Complete solutions for all your construction projects"
+    }
+   },
+   "formations": {
+    "title": {
+     "fr": "Nos Formations",
+     "en": "Our Training Courses"
+    },
+    "subtitle": {
+     "fr": "Formez-vous aux logiciels de conception avec nos experts",
+     "en": "Learn design software with our experts"
+    }
+   },
+   "realisations": {
+    "title": {
+     "fr": "Nos Réalisations",
+     "en": "Our Projects"
+    },
+    "subtitle": {
+     "fr": "Découvrez quelques-uns de nos projets récents",
+     "en": "Discover some of our recent projects"
+    }
+   },
+   "partners": {
+    "title": {
+     "fr": "Nos Partenaires",
+     "en": "Our Partners"
+    },
+    "subtitle": {
+     "fr": "Nous collaborons avec les meilleurs acteurs du secteur",
+     "en": "We work with the leading players in the sector"
+    }
+   },
+   "contact": {
+    "title": {
+     "fr": "Contactez-nous",
+     "en": "Contact us"
+    },
+    "subtitle": {
+     "fr": "N'hésitez pas à nous contacter pour tout renseignement ou devis",
+     "en": "Feel free to contact us for any information or quote"
+    }
+   },
+   "invoice": {
+    "title": {
+     "fr": "Générateur de Facture",
+     "en": "Invoice Generator"
+    },
+    "subtitle": {
+     "fr": "Créez vos factures professionnelles en quelques clics",
+     "en": "Create your professional invoices in a few clicks"
+    }
+   }
+  },
+  "footer": {
+   "about": {
+    "fr": "Spécialiste en construction depuis 5 ans, rénovation, béton armé et formation aux logiciels de conception architecturale. Nous transformons vos idées en réalités durables et innovantes.",
+    "en": "A construction specialist for 5 years — renovation, reinforced concrete and training in architectural design software. We turn your ideas into lasting, innovative realities."
+   },
+   "copyright": {
+    "fr": "Tous droits réservés.",
+    "en": "All rights reserved."
+   }
+  },
+  "invoice": {
+   "prefix": "FACT",
+   "tvaRate": 18,
+   "currency": "FCFA",
+   "defaultDueDays": 30,
+   "paymentTerms": {
+    "fr": "30 jours net à réception de facture.",
+    "en": "30 days net from receipt of invoice."
+   },
+   "bankDetails": "",
+   "mobileMoney": "+221 77 439 74 27",
+   "thanks": {
+    "fr": "Merci pour votre confiance !",
+    "en": "Thank you for your trust!"
+   },
+   "legalMentions": {
+    "fr": "",
+    "en": ""
+   },
+   "showLogo": true,
+   "accentColor": "#E8701A"
+  },
+  "formationsPage": {
+   "signupIntro": {
+    "fr": "Remplissez le formulaire ci-dessous : votre demande sera envoyée à notre équipe qui vous recontactera pour les modalités.",
+    "en": "Fill in the form below: your request will be sent to our team, who will contact you about the arrangements."
+   },
+   "emailSubject": {
+    "fr": "Inscription formation",
+    "en": "Training registration"
+   }
+  },
+  "seo": {
+   "title": {
+    "fr": "RASSOUL BTP Services - La lumière dans la construction",
+    "en": "RASSOUL BTP Services - The light in construction"
+   },
+   "description": {
+    "fr": "RASSOUL BTP Services, entreprise de BTP à Dakar : construction neuve, rénovation, béton armé, travaux publics, lotissements et formations aux logiciels AutoCAD, ArchiCAD, Revit, Lumion.",
+    "en": "RASSOUL BTP Services, a construction company in Dakar: new builds, renovation, reinforced concrete, public works, land development and training in AutoCAD, ArchiCAD, Revit and Lumion."
+   },
+   "keywords": {
+    "fr": "BTP Dakar, construction Sénégal, rénovation, béton armé, travaux publics, lotissement, vente de terrains, formation AutoCAD, formation ArchiCAD, formation Revit",
+    "en": "construction Dakar, building Senegal, renovation, reinforced concrete, public works, land development, AutoCAD training, ArchiCAD training, Revit training"
+   },
+   "ogImage": {
+    "url": "/brand/og-image.jpg",
+    "publicId": "",
+    "resourceType": "image"
+   }
+  }
+ },
+ "services": [
+  {
+   "_id": "fallback-8",
+   "features": [],
+   "gallery": [],
+   "cover": {
+    "url": ""
+   },
+   "slug": "construction-neuve",
+   "icon": "hard-hat",
+   "title": {
+    "fr": "Construction Neuve",
+    "en": "New Construction"
+   },
+   "summary": {
+    "fr": "Conception et réalisation de bâtiments résidentiels, commerciaux et industriels selon les normes en vigueur et les attentes de nos clients.",
+    "en": "Design and construction of residential, commercial and industrial buildings in line with current standards and our clients’ expectations."
+   },
+   "description": {
+    "fr": "Conception et réalisation de bâtiments résidentiels, commerciaux et industriels selon les normes en vigueur et les attentes de nos clients.",
+    "en": "Design and construction of residential, commercial and industrial buildings in line with current standards and our clients’ expectations."
+   },
+   "order": 0,
+   "active": true
+  },
+  {
+   "_id": "fallback-9",
+   "features": [],
+   "gallery": [],
+   "cover": {
+    "url": ""
+   },
+   "slug": "renovation-rehabilitation",
+   "icon": "home",
+   "title": {
+    "fr": "Rénovation & Réhabilitation",
+    "en": "Renovation & Rehabilitation"
+   },
+   "summary": {
+    "fr": "Transformation et modernisation de bâtiments existants pour améliorer leur fonctionnalité, leur esthétique et leur performance énergétique.",
+    "en": "Transformation and modernisation of existing buildings to improve their functionality, appearance and energy performance."
+   },
+   "description": {
+    "fr": "Transformation et modernisation de bâtiments existants pour améliorer leur fonctionnalité, leur esthétique et leur performance énergétique.",
+    "en": "Transformation and modernisation of existing buildings to improve their functionality, appearance and energy performance."
+   },
+   "order": 1,
+   "active": true
+  },
+  {
+   "_id": "fallback-10",
+   "features": [],
+   "gallery": [],
+   "cover": {
+    "url": ""
+   },
+   "slug": "travaux-publics",
+   "icon": "truck-pickup",
+   "title": {
+    "fr": "Travaux Publics",
+    "en": "Public Works"
+   },
+   "summary": {
+    "fr": "Réalisation d'infrastructures urbaines et rurales : voiries, réseaux, aménagements extérieurs et ouvrages d'art.",
+    "en": "Construction of urban and rural infrastructure: roads, utility networks, outdoor developments and engineering structures."
+   },
+   "description": {
+    "fr": "Réalisation d'infrastructures urbaines et rurales : voiries, réseaux, aménagements extérieurs et ouvrages d'art.",
+    "en": "Construction of urban and rural infrastructure: roads, utility networks, outdoor developments and engineering structures."
+   },
+   "order": 2,
+   "active": true
+  },
+  {
+   "_id": "fallback-11",
+   "features": [],
+   "gallery": [],
+   "cover": {
+    "url": ""
+   },
+   "slug": "conception-architecturale",
+   "icon": "pencil-ruler",
+   "title": {
+    "fr": "Conception Architecturale",
+    "en": "Architectural Design"
+   },
+   "summary": {
+    "fr": "Études architecturales, plans d'exécution, modélisation 3D et rendus photoréalistes pour visualiser vos projets avant réalisation.",
+    "en": "Architectural studies, construction drawings, 3D modelling and photorealistic renderings to visualise your projects before they are built."
+   },
+   "description": {
+    "fr": "Études architecturales, plans d'exécution, modélisation 3D et rendus photoréalistes pour visualiser vos projets avant réalisation.",
+    "en": "Architectural studies, construction drawings, 3D modelling and photorealistic renderings to visualise your projects before they are built."
+   },
+   "order": 3,
+   "active": true
+  },
+  {
+   "_id": "fallback-12",
+   "features": [],
+   "gallery": [],
+   "cover": {
+    "url": ""
+   },
+   "slug": "beton-arme",
+   "icon": "layer-group",
+   "title": {
+    "fr": "Béton Armé",
+    "en": "Reinforced Concrete"
+   },
+   "summary": {
+    "fr": "Calcul, conception et réalisation d'ouvrages en béton armé : dalles, poutres, poteaux, fondations et structures complexes selon les normes techniques.",
+    "en": "Calculation, design and construction of reinforced concrete works: slabs, beams, columns, foundations and complex structures to technical standards."
+   },
+   "description": {
+    "fr": "Calcul, conception et réalisation d'ouvrages en béton armé : dalles, poutres, poteaux, fondations et structures complexes selon les normes techniques.",
+    "en": "Calculation, design and construction of reinforced concrete works: slabs, beams, columns, foundations and complex structures to technical standards."
+   },
+   "order": 4,
+   "active": true
+  },
+  {
+   "_id": "fallback-13",
+   "features": [],
+   "gallery": [],
+   "cover": {
+    "url": ""
+   },
+   "slug": "plomberie",
+   "icon": "wrench",
+   "title": {
+    "fr": "Plomberie",
+    "en": "Plumbing"
+   },
+   "summary": {
+    "fr": "Installation, réparation et maintenance des systèmes de plomberie pour bâtiments résidentiels, commerciaux et industriels.",
+    "en": "Installation, repair and maintenance of plumbing systems for residential, commercial and industrial buildings."
+   },
+   "description": {
+    "fr": "Installation, réparation et maintenance des systèmes de plomberie pour bâtiments résidentiels, commerciaux et industriels.",
+    "en": "Installation, repair and maintenance of plumbing systems for residential, commercial and industrial buildings."
+   },
+   "order": 5,
+   "active": true
+  },
+  {
+   "_id": "fallback-14",
+   "features": [],
+   "gallery": [],
+   "cover": {
+    "url": ""
+   },
+   "slug": "electricite",
+   "icon": "bolt",
+   "title": {
+    "fr": "Électricité",
+    "en": "Electrical Work"
+   },
+   "summary": {
+    "fr": "Installation électrique complète, mise aux normes, dépannage et maintenance des systèmes électriques pour tous types de bâtiments.",
+    "en": "Complete electrical installation, compliance upgrades, troubleshooting and maintenance of electrical systems for all types of buildings."
+   },
+   "description": {
+    "fr": "Installation électrique complète, mise aux normes, dépannage et maintenance des systèmes électriques pour tous types de bâtiments.",
+    "en": "Complete electrical installation, compliance upgrades, troubleshooting and maintenance of electrical systems for all types of buildings."
+   },
+   "order": 6,
+   "active": true
+  },
+  {
+   "_id": "fallback-15",
+   "features": [],
+   "gallery": [],
+   "cover": {
+    "url": ""
+   },
+   "slug": "location-de-materiels",
+   "icon": "tools",
+   "title": {
+    "fr": "Location de matériels",
+    "en": "Equipment Rental"
+   },
+   "summary": {
+    "fr": "Location d'équipements et matériels de construction : grues, bulldozers, excavatrices, bétonnières, échafaudages et plus encore.",
+    "en": "Rental of construction equipment and machinery: cranes, bulldozers, excavators, concrete mixers, scaffolding and more."
+   },
+   "description": {
+    "fr": "Location d'équipements et matériels de construction : grues, bulldozers, excavatrices, bétonnières, échafaudages et plus encore.",
+    "en": "Rental of construction equipment and machinery: cranes, bulldozers, excavators, concrete mixers, scaffolding and more."
+   },
+   "order": 7,
+   "active": true
+  },
+  {
+   "_id": "fallback-16",
+   "features": [],
+   "gallery": [],
+   "cover": {
+    "url": ""
+   },
+   "slug": "vente-de-materiaux",
+   "icon": "pallet",
+   "title": {
+    "fr": "Vente de matériaux",
+    "en": "Building Materials Sales"
+   },
+   "summary": {
+    "fr": "Vente de matériaux de construction de qualité : ciment, acier, bois, carrelage, peinture, sanitaires et tous produits pour le BTP.",
+    "en": "Sale of quality building materials: cement, steel, timber, tiles, paint, sanitary ware and all products for construction."
+   },
+   "description": {
+    "fr": "Vente de matériaux de construction de qualité : ciment, acier, bois, carrelage, peinture, sanitaires et tous produits pour le BTP.",
+    "en": "Sale of quality building materials: cement, steel, timber, tiles, paint, sanitary ware and all products for construction."
+   },
+   "order": 8,
+   "active": true
+  },
+  {
+   "_id": "fallback-17",
+   "features": [],
+   "gallery": [],
+   "cover": {
+    "url": ""
+   },
+   "slug": "routes-et-voiries",
+   "icon": "road",
+   "title": {
+    "fr": "Routes et Voiries",
+    "en": "Roads & Highways"
+   },
+   "summary": {
+    "fr": "Construction et réhabilitation de routes, chaussées, trottoirs, réseaux d'assainissement et éclairage public.",
+    "en": "Construction and rehabilitation of roads, carriageways, pavements, sanitation networks and street lighting."
+   },
+   "description": {
+    "fr": "Construction et réhabilitation de routes, chaussées, trottoirs, réseaux d'assainissement et éclairage public.",
+    "en": "Construction and rehabilitation of roads, carriageways, pavements, sanitation networks and street lighting."
+   },
+   "order": 9,
+   "active": true
+  },
+  {
+   "_id": "fallback-18",
+   "features": [],
+   "gallery": [],
+   "cover": {
+    "url": ""
+   },
+   "slug": "lotissements",
+   "icon": "map-marked-alt",
+   "title": {
+    "fr": "Lotissements",
+    "en": "Land Development"
+   },
+   "summary": {
+    "fr": "Aménagement de lotissements, viabilisation des terrains, création de voies d'accès et installations des réseaux.",
+    "en": "Development of housing estates, land servicing, creation of access roads and installation of utility networks."
+   },
+   "description": {
+    "fr": "Aménagement de lotissements, viabilisation des terrains, création de voies d'accès et installations des réseaux.",
+    "en": "Development of housing estates, land servicing, creation of access roads and installation of utility networks."
+   },
+   "order": 10,
+   "active": true
+  },
+  {
+   "_id": "fallback-19",
+   "features": [],
+   "gallery": [],
+   "cover": {
+    "url": ""
+   },
+   "slug": "vente-de-terrains",
+   "icon": "warehouse",
+   "title": {
+    "fr": "Vente de Terrains",
+    "en": "Land Sales"
+   },
+   "summary": {
+    "fr": "Vente de terrains viabilisés pour construction résidentielle, commerciale ou industrielle dans les meilleures zones.",
+    "en": "Sale of serviced plots for residential, commercial or industrial construction in the best locations."
+   },
+   "description": {
+    "fr": "Vente de terrains viabilisés pour construction résidentielle, commerciale ou industrielle dans les meilleures zones.",
+    "en": "Sale of serviced plots for residential, commercial or industrial construction in the best locations."
+   },
+   "order": 11,
+   "active": true
+  }
+ ],
+ "formations": [
+  {
+   "_id": "fallback-20",
+   "gallery": [],
+   "cover": {
+    "url": ""
+   },
+   "summary": {
+    "fr": "",
+    "en": ""
+   },
+   "description": {
+    "fr": "",
+    "en": ""
+   },
+   "isPack": true,
+   "badge": {
+    "fr": "PACK COMPLET",
+    "en": "COMPLETE PACK"
+   },
+   "priceNote": {
+    "fr": "Accès immédiat après paiement",
+    "en": "Immediate access after payment"
+   },
+   "duration": {
+    "fr": "",
+    "en": ""
+   },
+   "highlights": [
+    {
+     "fr": "Accès automatique au contenu",
+     "en": "Automatic access to content"
+    }
+   ],
+   "slug": "pack-complet-professionnel",
+   "title": {
+    "fr": "Pack Complet Professionnel",
+    "en": "Complete Professional Pack"
+   },
+   "software": "AutoCAD · ArchiCAD · Revit · Lumion",
+   "price": 45000,
+   "priceLabel": {
+    "fr": "45.000F",
+    "en": "45,000 F"
+   },
+   "program": [
+    {
+     "fr": "AutoCAD Professionnel - Tutoriels vidéos complets",
+     "en": "Professional AutoCAD - Complete video tutorials"
+    },
+    {
+     "fr": "ArchiCAD Avancé - Modules d'apprentissage",
+     "en": "Advanced ArchiCAD - Learning modules"
+    },
+    {
+     "fr": "Revit Architecture - Cours en vidéo HD",
+     "en": "Revit Architecture - HD video lessons"
+    },
+    {
+     "fr": "Lumion Pro - Techniques de rendu réaliste",
+     "en": "Lumion Pro - Realistic rendering techniques"
+    },
+    {
+     "fr": "Documents PDF téléchargeables",
+     "en": "Downloadable PDF documents"
+    },
+    {
+     "fr": "Fichiers d'exercices pratiques",
+     "en": "Practical exercise files"
+    },
+    {
+     "fr": "Accès à vie au contenu",
+     "en": "Lifetime access to content"
+    },
+    {
+     "fr": "Mises à jour gratuites",
+     "en": "Free updates"
+    }
+   ],
+   "order": 0,
+   "active": true
+  },
+  {
+   "_id": "fallback-21",
+   "gallery": [],
+   "cover": {
+    "url": ""
+   },
+   "summary": {
+    "fr": "",
+    "en": ""
+   },
+   "description": {
+    "fr": "",
+    "en": ""
+   },
+   "isPack": false,
+   "badge": {
+    "fr": "",
+    "en": ""
+   },
+   "priceNote": {
+    "fr": "Mensualité : 25.000F",
+    "en": "Monthly instalment: 25,000 F"
+   },
+   "duration": {
+    "fr": "1 mois",
+    "en": "1 month"
+   },
+   "highlights": [],
+   "slug": "formation-autocad",
+   "title": {
+    "fr": "Formation AutoCAD",
+    "en": "AutoCAD Training"
+   },
+   "software": "AutoCAD",
+   "price": 50000,
+   "monthly": 25000,
+   "priceLabel": {
+    "fr": "50.000F pour 2 mois",
+    "en": "50,000 F for 2 months"
+   },
+   "program": [
+    {
+     "fr": "Paramétrage des unités, des calques",
+     "en": "Setting up units and layers"
+    },
+    {
+     "fr": "Conception 2D",
+     "en": "2D design"
+    },
+    {
+     "fr": "Lecture des plans",
+     "en": "Reading plans"
+    },
+    {
+     "fr": "Dessin 2D",
+     "en": "2D drawing"
+    },
+    {
+     "fr": "Création des hachures",
+     "en": "Creating hatches"
+    },
+    {
+     "fr": "Impression des plans, coupes et façades",
+     "en": "Printing plans, sections and elevations"
+    },
+    {
+     "fr": "Création de page de garde",
+     "en": "Creating a title page"
+    },
+    {
+     "fr": "Installation du logiciel AutoCAD 2024 gratuite",
+     "en": "Free installation of AutoCAD 2024"
+    }
+   ],
+   "order": 1,
+   "active": true
+  },
+  {
+   "_id": "fallback-22",
+   "gallery": [],
+   "cover": {
+    "url": ""
+   },
+   "summary": {
+    "fr": "",
+    "en": ""
+   },
+   "description": {
+    "fr": "",
+    "en": ""
+   },
+   "isPack": false,
+   "badge": {
+    "fr": "",
+    "en": ""
+   },
+   "priceNote": {
+    "fr": "Mensualité : 25.000F",
+    "en": "Monthly instalment: 25,000 F"
+   },
+   "duration": {
+    "fr": "1 mois",
+    "en": "1 month"
+   },
+   "highlights": [],
+   "slug": "formation-archicad",
+   "title": {
+    "fr": "Formation ArchiCAD",
+    "en": "ArchiCAD Training"
+   },
+   "software": "ArchiCAD",
+   "price": 50000,
+   "monthly": 25000,
+   "priceLabel": {
+    "fr": "50.000F pour 2 mois",
+    "en": "50,000 F for 2 months"
+   },
+   "program": [
+    {
+     "fr": "Paramétrage des étages, des unités de travail, de cotations, des murs, portes, fenêtres",
+     "en": "Setting up storeys, working units, dimensions, walls, doors and windows"
+    },
+    {
+     "fr": "Conception 2D",
+     "en": "2D design"
+    },
+    {
+     "fr": "Lecture des plans",
+     "en": "Reading plans"
+    },
+    {
+     "fr": "Dessin 2D",
+     "en": "2D drawing"
+    },
+    {
+     "fr": "Modélisation 3D",
+     "en": "3D modelling"
+    },
+    {
+     "fr": "Impression des plans, coupes et façades",
+     "en": "Printing plans, sections and elevations"
+    },
+    {
+     "fr": "Création de page de garde",
+     "en": "Creating a title page"
+    },
+    {
+     "fr": "Installation ArchiCAD 28 gratuite",
+     "en": "Free installation of ArchiCAD 28"
+    }
+   ],
+   "order": 2,
+   "active": true
+  },
+  {
+   "_id": "fallback-23",
+   "gallery": [],
+   "cover": {
+    "url": ""
+   },
+   "summary": {
+    "fr": "",
+    "en": ""
+   },
+   "description": {
+    "fr": "",
+    "en": ""
+   },
+   "isPack": false,
+   "badge": {
+    "fr": "",
+    "en": ""
+   },
+   "priceNote": {
+    "fr": "",
+    "en": ""
+   },
+   "duration": {
+    "fr": "2 mois",
+    "en": "2 months"
+   },
+   "highlights": [],
+   "slug": "formation-revit-architecture",
+   "title": {
+    "fr": "Formation REVIT Architecture",
+    "en": "REVIT Architecture Training"
+   },
+   "software": "Revit",
+   "price": 70000,
+   "priceLabel": {
+    "fr": "70.000F",
+    "en": "70,000 F"
+   },
+   "program": [
+    {
+     "fr": "Modélisation 2D/3D",
+     "en": "2D/3D modelling"
+    },
+    {
+     "fr": "Plans et élévations",
+     "en": "Plans and elevations"
+    },
+    {
+     "fr": "Vues 3D, coupes et façades",
+     "en": "3D views, sections and elevations"
+    },
+    {
+     "fr": "Outils BIM/MEP",
+     "en": "BIM/MEP tools"
+    },
+    {
+     "fr": "Documents techniques",
+     "en": "Technical documents"
+    },
+    {
+     "fr": "Conception paramétrique",
+     "en": "Parametric design"
+    },
+    {
+     "fr": "Rendu et animation",
+     "en": "Rendering and animation"
+    },
+    {
+     "fr": "Installation du logiciel REVIT gratuite",
+     "en": "Free installation of REVIT"
+    }
+   ],
+   "order": 3,
+   "active": true
+  },
+  {
+   "_id": "fallback-24",
+   "gallery": [],
+   "cover": {
+    "url": ""
+   },
+   "summary": {
+    "fr": "",
+    "en": ""
+   },
+   "description": {
+    "fr": "",
+    "en": ""
+   },
+   "isPack": false,
+   "badge": {
+    "fr": "",
+    "en": ""
+   },
+   "priceNote": {
+    "fr": "",
+    "en": ""
+   },
+   "duration": {
+    "fr": "1 mois",
+    "en": "1 month"
+   },
+   "highlights": [],
+   "slug": "formation-lumion",
+   "title": {
+    "fr": "Formation Lumion",
+    "en": "Lumion Training"
+   },
+   "software": "Lumion",
+   "price": 50000,
+   "priceLabel": {
+    "fr": "50.000F",
+    "en": "50,000 F"
+   },
+   "program": [
+    {
+     "fr": "Importation du fichier",
+     "en": "Importing the file"
+    },
+    {
+     "fr": "Positionnement du fichier",
+     "en": "Positioning the file"
+    },
+    {
+     "fr": "Aménagement",
+     "en": "Landscaping and layout"
+    },
+    {
+     "fr": "Réglage de la lumière",
+     "en": "Lighting settings"
+    },
+    {
+     "fr": "Positionnement du soleil",
+     "en": "Sun positioning"
+    },
+    {
+     "fr": "Décoration intérieure et extérieure",
+     "en": "Interior and exterior decoration"
+    },
+    {
+     "fr": "Technique de prise de photo et de vidéo",
+     "en": "Photo and video capture techniques"
+    },
+    {
+     "fr": "Installation du logiciel Lumion 8-12,5 gratuite",
+     "en": "Free installation of Lumion 8-12.5"
+    }
+   ],
+   "order": 4,
+   "active": true
+  },
+  {
+   "_id": "fallback-25",
+   "gallery": [],
+   "cover": {
+    "url": ""
+   },
+   "summary": {
+    "fr": "",
+    "en": ""
+   },
+   "description": {
+    "fr": "",
+    "en": ""
+   },
+   "isPack": false,
+   "badge": {
+    "fr": "",
+    "en": ""
+   },
+   "priceNote": {
+    "fr": "",
+    "en": ""
+   },
+   "duration": {
+    "fr": "3 mois",
+    "en": "3 months"
+   },
+   "highlights": [],
+   "slug": "formation-rsa",
+   "title": {
+    "fr": "Formation RSA",
+    "en": "RSA Training"
+   },
+   "software": "Robot Structural Analysis",
+   "price": 150000,
+   "priceLabel": {
+    "fr": "150.000F",
+    "en": "150,000 F"
+   },
+   "program": [
+    {
+     "fr": "Introduction à Robot Structural Analysis",
+     "en": "Introduction to Robot Structural Analysis"
+    },
+    {
+     "fr": "Modélisation des structures",
+     "en": "Structural modelling"
+    },
+    {
+     "fr": "Analyse des charges et contraintes",
+     "en": "Load and stress analysis"
+    },
+    {
+     "fr": "Calculs structurels avancés",
+     "en": "Advanced structural calculations"
+    },
+    {
+     "fr": "Optimisation des structures",
+     "en": "Structural optimisation"
+    },
+    {
+     "fr": "Rapports techniques détaillés",
+     "en": "Detailed technical reports"
+    },
+    {
+     "fr": "Intégration avec AutoCAD et Revit",
+     "en": "Integration with AutoCAD and Revit"
+    },
+    {
+     "fr": "Installation du logiciel RSA gratuite",
+     "en": "Free installation of RSA"
+    }
+   ],
+   "order": 5,
+   "active": true
+  },
+  {
+   "_id": "fallback-26",
+   "gallery": [],
+   "cover": {
+    "url": ""
+   },
+   "summary": {
+    "fr": "",
+    "en": ""
+   },
+   "description": {
+    "fr": "",
+    "en": ""
+   },
+   "isPack": false,
+   "badge": {
+    "fr": "",
+    "en": ""
+   },
+   "priceNote": {
+    "fr": "",
+    "en": ""
+   },
+   "duration": {
+    "fr": "4 mois",
+    "en": "4 months"
+   },
+   "highlights": [],
+   "slug": "formation-d5-render",
+   "title": {
+    "fr": "Formation D5 Render",
+    "en": "D5 Render Training"
+   },
+   "software": "D5 Render",
+   "price": 100000,
+   "priceLabel": {
+    "fr": "100.000F",
+    "en": "100,000 F"
+   },
+   "program": [
+    {
+     "fr": "Introduction à D5 Render",
+     "en": "Introduction to D5 Render"
+    },
+    {
+     "fr": "Importation de modèles 3D",
+     "en": "Importing 3D models"
+    },
+    {
+     "fr": "Matériaux et textures avancés",
+     "en": "Advanced materials and textures"
+    },
+    {
+     "fr": "Éclairage et illumination réaliste",
+     "en": "Realistic lighting and illumination"
+    },
+    {
+     "fr": "Animation et scènes dynamiques",
+     "en": "Animation and dynamic scenes"
+    },
+    {
+     "fr": "Rendu en temps réel",
+     "en": "Real-time rendering"
+    },
+    {
+     "fr": "Export de vidéos et images HD",
+     "en": "Exporting HD videos and images"
+    },
+    {
+     "fr": "Installation de D5 Render gratuite",
+     "en": "Free installation of D5 Render"
+    }
+   ],
+   "order": 6,
+   "active": true
+  },
+  {
+   "_id": "fallback-27",
+   "gallery": [],
+   "cover": {
+    "url": ""
+   },
+   "summary": {
+    "fr": "",
+    "en": ""
+   },
+   "description": {
+    "fr": "",
+    "en": ""
+   },
+   "isPack": false,
+   "badge": {
+    "fr": "",
+    "en": ""
+   },
+   "priceNote": {
+    "fr": "",
+    "en": ""
+   },
+   "duration": {
+    "fr": "3 mois",
+    "en": "3 months"
+   },
+   "highlights": [],
+   "slug": "formation-graitec",
+   "title": {
+    "fr": "Formation Graitec",
+    "en": "Graitec Training"
+   },
+   "software": "Graitec",
+   "price": 170000,
+   "priceLabel": {
+    "fr": "170.000F",
+    "en": "170,000 F"
+   },
+   "program": [
+    {
+     "fr": "Présentation de la suite Graitec",
+     "en": "Overview of the Graitec suite"
+    },
+    {
+     "fr": "Modélisation BIM avancée",
+     "en": "Advanced BIM modelling"
+    },
+    {
+     "fr": "Calculs de structures complexes",
+     "en": "Complex structural calculations"
+    },
+    {
+     "fr": "Gestion des projets de construction",
+     "en": "Construction project management"
+    },
+    {
+     "fr": "Intégration des différents modules",
+     "en": "Integrating the different modules"
+    },
+    {
+     "fr": "Réalisation de projets complets",
+     "en": "Completing full projects"
+    },
+    {
+     "fr": "Export et échange de données",
+     "en": "Data export and exchange"
+    },
+    {
+     "fr": "Installation de Graitec gratuite",
+     "en": "Free installation of Graitec"
+    }
+   ],
+   "order": 7,
+   "active": true
+  },
+  {
+   "_id": "fallback-28",
+   "gallery": [],
+   "cover": {
+    "url": ""
+   },
+   "summary": {
+    "fr": "",
+    "en": ""
+   },
+   "description": {
+    "fr": "",
+    "en": ""
+   },
+   "isPack": false,
+   "badge": {
+    "fr": "",
+    "en": ""
+   },
+   "priceNote": {
+    "fr": "Mensualité : 50.000F",
+    "en": "Monthly instalment: 50,000 F"
+   },
+   "duration": {
+    "fr": "3 mois",
+    "en": "3 months"
+   },
+   "highlights": [],
+   "slug": "formation-metre",
+   "title": {
+    "fr": "Formation Métré",
+    "en": "Quantity Surveying Training"
+   },
+   "software": "TCQ · AvancIT · Métré Express",
+   "price": 150000,
+   "monthly": 50000,
+   "priceLabel": {
+    "fr": "150.000F",
+    "en": "150,000 F"
+   },
+   "program": [
+    {
+     "fr": "Introduction au métré et décompte quantitatif",
+     "en": "Introduction to quantity surveying and take-off"
+    },
+    {
+     "fr": "Cahier des charges et analyse des prix unitaires",
+     "en": "Specifications and unit price analysis"
+    },
+    {
+     "fr": "Logiciels de métré (TCQ, AvancIT, Métré Express)",
+     "en": "Quantity surveying software (TCQ, AvancIT, Métré Express)"
+    },
+    {
+     "fr": "Établissement des bordereaux de prix",
+     "en": "Preparing bills of quantities"
+    },
+    {
+     "fr": "Calcul des quantités de matériaux et ouvrages",
+     "en": "Calculating quantities of materials and works"
+    },
+    {
+     "fr": "Rédaction des mémoires techniques",
+     "en": "Writing technical reports"
+    },
+    {
+     "fr": "Consultation des entreprises et analyse des offres",
+     "en": "Contractor consultation and bid analysis"
+    },
+    {
+     "fr": "Installation des logiciels de métré gratuits",
+     "en": "Free installation of quantity surveying software"
+    }
+   ],
+   "order": 8,
+   "active": true
+  }
+ ],
+ "categories": [
+  {
+   "_id": "fallback-1",
+   "slug": "construction",
+   "name": {
+    "fr": "Construction",
+    "en": "Construction"
+   },
+   "order": 0,
+   "active": true
+  },
+  {
+   "_id": "fallback-2",
+   "slug": "renovation",
+   "name": {
+    "fr": "Rénovation",
+    "en": "Renovation"
+   },
+   "order": 1,
+   "active": true
+  },
+  {
+   "_id": "fallback-3",
+   "slug": "beton",
+   "name": {
+    "fr": "Béton Armé",
+    "en": "Reinforced Concrete"
+   },
+   "order": 2,
+   "active": true
+  },
+  {
+   "_id": "fallback-4",
+   "slug": "plomberie",
+   "name": {
+    "fr": "Plomberie",
+    "en": "Plumbing"
+   },
+   "order": 3,
+   "active": true
+  },
+  {
+   "_id": "fallback-5",
+   "slug": "electricite",
+   "name": {
+    "fr": "Électricité",
+    "en": "Electrical"
+   },
+   "order": 4,
+   "active": true
+  },
+  {
+   "_id": "fallback-6",
+   "slug": "public",
+   "name": {
+    "fr": "Travaux Publics",
+    "en": "Public Works"
+   },
+   "order": 5,
+   "active": true
+  },
+  {
+   "_id": "fallback-7",
+   "slug": "formation",
+   "name": {
+    "fr": "Formations",
+    "en": "Training"
+   },
+   "order": 6,
+   "active": true
+  }
+ ],
+ "realisations": [
+  {
+   "_id": "fallback-29",
+   "gallery": [],
+   "client": "",
+   "location": "",
+   "year": "",
+   "slug": "residence-les-luminaires",
+   "category": {
+    "_id": "fallback-1",
+    "slug": "construction",
+    "name": {
+     "fr": "Construction",
+     "en": "Construction"
+    }
+   },
+   "title": {
+    "fr": "Résidence \"Les Luminaires\"",
+    "en": "\"Les Luminaires\" Residence"
+   },
+   "description": {
+    "fr": "Construction d'une résidence moderne de 12 appartements avec des espaces verts intégrés et des équipements de haute qualité.",
+    "en": "Construction of a modern 12-apartment residence with integrated green spaces and high-quality amenities."
+   },
+   "cover": {
+    "url": "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80",
+    "publicId": "",
+    "resourceType": "image",
+    "alt": {
+     "fr": "Résidence moderne",
+     "en": "Modern residence"
+    }
+   },
+   "order": 0,
+   "active": true
+  },
+  {
+   "_id": "fallback-30",
+   "gallery": [],
+   "client": "",
+   "location": "",
+   "year": "",
+   "slug": "renovation-de-bureaux",
+   "category": {
+    "_id": "fallback-2",
+    "slug": "renovation",
+    "name": {
+     "fr": "Rénovation",
+     "en": "Renovation"
+    }
+   },
+   "title": {
+    "fr": "Rénovation de bureaux",
+    "en": "Office Renovation"
+   },
+   "description": {
+    "fr": "Transformation complète d'un ancien entrepôt en espaces de bureaux modernes et fonctionnels pour une entreprise de technologie.",
+    "en": "Complete conversion of a former warehouse into modern, functional office space for a technology company."
+   },
+   "cover": {
+    "url": "https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80",
+    "publicId": "",
+    "resourceType": "image",
+    "alt": {
+     "fr": "Bureau rénové",
+     "en": "Renovated office"
+    }
+   },
+   "order": 1,
+   "active": true
+  },
+  {
+   "_id": "fallback-31",
+   "gallery": [],
+   "client": "",
+   "location": "",
+   "year": "",
+   "slug": "structure-beton-arme-immeuble",
+   "category": {
+    "_id": "fallback-3",
+    "slug": "beton",
+    "name": {
+     "fr": "Béton Armé",
+     "en": "Reinforced Concrete"
+    }
+   },
+   "title": {
+    "fr": "Structure béton armé pour immeuble",
+    "en": "Reinforced Concrete Structure for a Building"
+   },
+   "description": {
+    "fr": "Calcul et réalisation de la structure en béton armé pour un immeuble de 5 étages avec sous-sol dans le centre-ville de Dakar.",
+    "en": "Design and construction of the reinforced concrete structure for a 5-storey building with a basement in downtown Dakar."
+   },
+   "cover": {
+    "url": "https://images.unsplash.com/photo-1545235617-9465d2a55698?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80",
+    "publicId": "",
+    "resourceType": "image",
+    "alt": {
+     "fr": "Structure béton armé",
+     "en": "Reinforced concrete structure"
+    }
+   },
+   "order": 2,
+   "active": true
+  },
+  {
+   "_id": "fallback-32",
+   "gallery": [],
+   "client": "",
+   "location": "",
+   "year": "",
+   "slug": "systeme-de-plomberie-complet",
+   "category": {
+    "_id": "fallback-4",
+    "slug": "plomberie",
+    "name": {
+     "fr": "Plomberie",
+     "en": "Plumbing"
+    }
+   },
+   "title": {
+    "fr": "Système de plomberie complet",
+    "en": "Complete Plumbing System"
+   },
+   "description": {
+    "fr": "Installation complète du système de plomberie pour un complexe résidentiel de 20 villas avec réseau d'eau chaude et froide.",
+    "en": "Complete plumbing installation for a residential complex of 20 villas, with hot and cold water networks."
+   },
+   "cover": {
+    "url": "https://images.unsplash.com/photo-1600566752355-35792bedcfea?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80",
+    "publicId": "",
+    "resourceType": "image",
+    "alt": {
+     "fr": "Installation plomberie",
+     "en": "Plumbing installation"
+    }
+   },
+   "order": 3,
+   "active": true
+  },
+  {
+   "_id": "fallback-33",
+   "gallery": [],
+   "client": "",
+   "location": "",
+   "year": "",
+   "slug": "installation-electrique-industrielle",
+   "category": {
+    "_id": "fallback-5",
+    "slug": "electricite",
+    "name": {
+     "fr": "Électricité",
+     "en": "Electrical"
+    }
+   },
+   "title": {
+    "fr": "Installation électrique industrielle",
+    "en": "Industrial Electrical Installation"
+   },
+   "description": {
+    "fr": "Réalisation du système électrique complet pour une usine de production avec tableau général basse tension et éclairage LED.",
+    "en": "Complete electrical system for a production plant, including a main low-voltage switchboard and LED lighting."
+   },
+   "cover": {
+    "url": "https://images.unsplash.com/photo-1621905252507-b35492cc74b4?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80",
+    "publicId": "",
+    "resourceType": "image",
+    "alt": {
+     "fr": "Installation électrique",
+     "en": "Electrical installation"
+    }
+   },
+   "order": 4,
+   "active": true
+  },
+  {
+   "_id": "fallback-34",
+   "gallery": [],
+   "client": "",
+   "location": "",
+   "year": "",
+   "slug": "amenagement-place-publique",
+   "category": {
+    "_id": "fallback-6",
+    "slug": "public",
+    "name": {
+     "fr": "Travaux Publics",
+     "en": "Public Works"
+    }
+   },
+   "title": {
+    "fr": "Aménagement d'une place publique",
+    "en": "Public Square Development"
+   },
+   "description": {
+    "fr": "Création d'un espace public avec fontaine, éclairage LED et mobilier urbain dans le centre-ville de Dakar.",
+    "en": "Creation of a public space with a fountain, LED lighting and street furniture in downtown Dakar."
+   },
+   "cover": {
+    "url": "https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80",
+    "publicId": "",
+    "resourceType": "image",
+    "alt": {
+     "fr": "Aménagement urbain",
+     "en": "Urban development"
+    }
+   },
+   "order": 5,
+   "active": true
+  },
+  {
+   "_id": "fallback-35",
+   "gallery": [],
+   "client": "",
+   "location": "",
+   "year": "",
+   "slug": "session-formation-autocad",
+   "category": {
+    "_id": "fallback-7",
+    "slug": "formation",
+    "name": {
+     "fr": "Formations",
+     "en": "Training"
+    }
+   },
+   "title": {
+    "fr": "Session de formation AutoCAD",
+    "en": "AutoCAD Training Session"
+   },
+   "description": {
+    "fr": "Formation intensive d'un mois pour 15 professionnels du BTP sur les techniques avancées de conception avec AutoCAD 2024.",
+    "en": "One-month intensive training for 15 construction professionals on advanced design techniques with AutoCAD 2024."
+   },
+   "cover": {
+    "url": "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80",
+    "publicId": "",
+    "resourceType": "image",
+    "alt": {
+     "fr": "Session de formation",
+     "en": "Training session"
+    }
+   },
+   "order": 6,
+   "active": true
+  },
+  {
+   "_id": "fallback-36",
+   "gallery": [],
+   "client": "",
+   "location": "",
+   "year": "",
+   "slug": "lotissement-les-jardins-du-soleil",
+   "category": {
+    "_id": "fallback-1",
+    "slug": "construction",
+    "name": {
+     "fr": "Construction",
+     "en": "Construction"
+    }
+   },
+   "title": {
+    "fr": "Lotissement \"Les Jardins du Soleil\"",
+    "en": "\"Les Jardins du Soleil\" Housing Estate"
+   },
+   "description": {
+    "fr": "Aménagement d'un lotissement de 50 parcelles avec viabilisation complète, voies d'accès et éclairage public.",
+    "en": "Development of a 50-plot housing estate with full servicing, access roads and street lighting."
+   },
+   "cover": {
+    "url": "https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80",
+    "publicId": "",
+    "resourceType": "image",
+    "alt": {
+     "fr": "Lotissement",
+     "en": "Housing estate"
+    }
+   },
+   "order": 7,
+   "active": true
+  }
+ ],
+ "partners": [
+  {
+   "_id": "fallback-37",
+   "logo": {
+    "url": ""
+   },
+   "website": "",
+   "name": "Lafarge",
+   "order": 0,
+   "active": true
+  },
+  {
+   "_id": "fallback-38",
+   "logo": {
+    "url": ""
+   },
+   "website": "",
+   "name": "Sénégal Matériaux",
+   "order": 1,
+   "active": true
+  },
+  {
+   "_id": "fallback-39",
+   "logo": {
+    "url": ""
+   },
+   "website": "",
+   "name": "AutoDesk",
+   "order": 2,
+   "active": true
+  },
+  {
+   "_id": "fallback-40",
+   "logo": {
+    "url": ""
+   },
+   "website": "",
+   "name": "Graphisoft",
+   "order": 3,
+   "active": true
+  },
+  {
+   "_id": "fallback-41",
+   "logo": {
+    "url": ""
+   },
+   "website": "",
+   "name": "Sonatel",
+   "order": 4,
+   "active": true
+  },
+  {
+   "_id": "fallback-42",
+   "logo": {
+    "url": ""
+   },
+   "website": "",
+   "name": "Béton Sénégal",
+   "order": 5,
+   "active": true
+  },
+  {
+   "_id": "fallback-43",
+   "logo": {
+    "url": ""
+   },
+   "website": "",
+   "name": "Ciments du Sahel",
+   "order": 6,
+   "active": true
+  },
+  {
+   "_id": "fallback-44",
+   "logo": {
+    "url": ""
+   },
+   "website": "",
+   "name": "SOTRACO",
+   "order": 7,
+   "active": true
+  },
+  {
+   "_id": "fallback-45",
+   "logo": {
+    "url": ""
+   },
+   "website": "",
+   "name": "EDF",
+   "order": 8,
+   "active": true
+  },
+  {
+   "_id": "fallback-46",
+   "logo": {
+    "url": ""
+   },
+   "website": "",
+   "name": "Volvo CE",
+   "order": 9,
+   "active": true
+  }
+ ]
+}

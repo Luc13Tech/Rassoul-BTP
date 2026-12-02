@@ -1,0 +1,24 @@
+{
+  "name": "rassoul-btp-services",
+  "private": true,
+  "version": "2.0.0",
+  "description": "Plateforme RASSOUL BTP Services — site public bilingue (FR/EN) et facture en ligne",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "pdf-lib": "^1.17.1",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.5.2",
+    "vite": "^6.3.5"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
