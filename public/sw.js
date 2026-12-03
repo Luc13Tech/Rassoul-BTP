@@ -1,6 +1,6 @@
 /* Service worker RASSOUL BTP Services
  * Incrémenter CACHE_VERSION à chaque livraison pour forcer la mise à jour. */
-const CACHE_VERSION = 'rbtp-v2.1.1';
+const CACHE_VERSION = 'rbtp-v2.1.2';
 const STATIC_CACHE = `${CACHE_VERSION}-static`;
 const RUNTIME_CACHE = `${CACHE_VERSION}-runtime`;
 
