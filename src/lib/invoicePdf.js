@@ -1,4 +1,5 @@
 import { PDFDocument, StandardFonts, rgb } from 'pdf-lib';
+import { invoiceMethods } from './invoiceLabels.js';
 
 /**
  * Génère la facture en PDF A4 (Times), avec le logo de l'entreprise,
@@ -298,9 +299,7 @@ export async function buildInvoicePdf(inv, labels, lang = 'fr') {
   y -= 10;
   const blocks = [];
   if (inv.company?.paymentTerms) blocks.push([labels.terms, inv.company.paymentTerms]);
-  const methods = [];
-  if (inv.company?.bankDetails) methods.push(`• ${labels.bank} : ${inv.company.bankDetails}`);
-  if (inv.company?.mobileMoney) methods.push(`• ${labels.mobileMoney} : ${inv.company.mobileMoney}`);
+  const methods = invoiceMethods(inv.company, labels).map((m) => `• ${m.label}${m.details ? ` : ${m.details}` : ''}`);
   if (methods.length) blocks.push([labels.paymentMethods, methods.join('\n')]);
   for (const [title, body] of blocks) {
     const lines = wrap(body, font, 9.5, contentW - 20);

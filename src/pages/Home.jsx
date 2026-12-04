@@ -11,7 +11,8 @@ import {
 
 export default function Home() {
   const { t, tr, lang } = useLang();
-  const { settings = {}, services = [], formations = [], realisations = [], categories = [], partners = [] } = useSite();
+  const { settings = {}, services = [], formations = [], realisations = [], categories = [], partners = [], years = 5 } = useSite();
+  const yearsStat = settings.stats?.find((s) => s.kind === 'years');
   const hero = settings.hero || {};
   const about = settings.about || {};
   const sections = settings.sections || {};
@@ -94,8 +95,8 @@ export default function Home() {
               </div>
             ))}
             <div className="about-mosaic__badge">
-              <span className="about-mosaic__badge-num">{settings.stats?.find((s) => s.icon === 'award')?.value ?? 5}</span>
-              <span className="about-mosaic__badge-txt">{tr(settings.stats?.find((s) => s.icon === 'award')?.label)}</span>
+              <span className="about-mosaic__badge-num">{years}</span>
+              <span className="about-mosaic__badge-txt">{tr(yearsStat?.label) || t('about.years')}</span>
             </div>
           </div>
           <div className="about-teaser__text">

@@ -24,3 +24,14 @@ export function invoiceLabels(t, lang = 'fr') {
     page: 'Page',
   };
 }
+
+/** Moyens de paiement d'une facture (liste récente ou anciens champs) */
+export function invoiceMethods(company = {}, labels = {}) {
+  if (Array.isArray(company.paymentMethods) && company.paymentMethods.length) {
+    return company.paymentMethods.filter((m) => m && m.label).map((m) => ({ label: m.label, details: m.details || '' }));
+  }
+  const out = [];
+  if (company.bankDetails) out.push({ label: labels.bank || 'Virement bancaire', details: company.bankDetails });
+  if (company.mobileMoney) out.push({ label: labels.mobileMoney || 'Mobile Money', details: company.mobileMoney });
+  return out;
+}

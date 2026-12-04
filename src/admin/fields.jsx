@@ -29,7 +29,7 @@ export function FormFields({ fields, value, onChange, lang, context = {} }) {
         }
         const v = getPath(value, f.key);
         return (
-          <div key={f.key} className={`a-field ${f.full || ['i18n', 'textarea', 'media', 'gallery', 'i18nList', 'stats'].includes(f.type) ? 'a-field--full' : ''}`}>
+          <div key={f.key} className={`a-field ${f.full || ['i18n', 'textarea', 'media', 'gallery', 'i18nList', 'stats', 'paymentMethods'].includes(f.type) ? 'a-field--full' : ''}`}>
             <FieldControl field={f} value={v} onChange={set(f.key)} lang={lang} context={context} />
           </div>
         );
@@ -144,6 +144,8 @@ function FieldControl({ field, value, onChange, lang, context }) {
       return <I18nList field={f} value={value} onChange={onChange} lang={lang} />;
     case 'stats':
       return <StatsField field={f} value={value} onChange={onChange} lang={lang} />;
+    case 'paymentMethods':
+      return <PaymentMethodsField field={f} value={value} onChange={onChange} />;
     default:
       return (
         <label className="a-control">
@@ -491,7 +493,14 @@ function StatsField({ field, value, onChange, lang }) {
           <div key={i} className="a-stats__row">
             <label>
               <small>Valeur</small>
-              <input type="number" value={s.value ?? 0} onChange={(e) => upd(i, { value: Number(e.target.value) || 0 })} />
+              <input
+                type="number"
+                value={s.kind === 'years' ? '' : s.value ?? 0}
+                placeholder={s.kind === 'years' ? 'Auto' : ''}
+                disabled={s.kind === 'years'}
+                title={s.kind === 'years' ? 'Valeur automatique (Coordonnées → Années d’expérience)' : undefined}
+                onChange={(e) => upd(i, { value: Number(e.target.value) || 0 })}
+              />
             </label>
             <label>
               <small>Suffixe</small>
@@ -514,14 +523,82 @@ function StatsField({ field, value, onChange, lang }) {
             <button type="button" className="a-icon-btn" onClick={() => onChange(list.filter((_, k) => k !== i))} aria-label="Supprimer">
               <Icon name="trash" size={16} />
             </button>
+            <label className="a-stats__auto">
+              <input type="checkbox" checked={s.kind === 'years'} onChange={(e) => upd(i, { kind: e.target.checked ? 'years' : '' })} />
+              <span>Années d’expérience (automatique)</span>
+            </label>
           </div>
         ))}
       </div>
+      {field.hint && <span className="a-hint">{field.hint}</span>}
       {list.length < 8 && (
         <button type="button" className="a-btn a-btn--ghost a-btn--sm" onClick={() => onChange([...list, { value: 0, suffix: '', label: { ...EMPTY_I18N }, icon: 'award' }])}>
           <Icon name="plus" size={16} /> Ajouter un chiffre
         </button>
       )}
+    </div>
+  );
+}
+
+/* ─── Moyens de paiement (factures) ─────────────────────── */
+const PAYMENT_SUGGESTIONS = ['Wave', 'Orange Money', 'Free Money', 'Mobile Money', 'Carte bancaire', 'Virement bancaire', 'Espèces', 'Chèque'];
+
+function PaymentMethodsField({ field, value, onChange }) {
+  const list = Array.isArray(value) ? value : [];
+  const upd = (i, patch) => onChange(list.map((x, k) => (k === i ? { ...x, ...patch } : x)));
+  const move = (i, d) => {
+    const j = i + d;
+    if (j < 0 || j >= list.length) return;
+    const next = [...list];
+    [next[i], next[j]] = [next[j], next[i]];
+    onChange(next);
+  };
+  const missing = PAYMENT_SUGGESTIONS.filter((n) => !list.some((m) => m.label?.toLowerCase() === n.toLowerCase()));
+  return (
+    <div className="a-control">
+      <span className="a-label">{field.label}</span>
+      <div className="a-pay">
+        {list.map((m, i) => (
+          <div key={i} className={`a-pay__row ${m.active === false ? 'is-off' : ''}`}>
+            <label className="a-toggle a-pay__toggle" title={m.active === false ? 'Masqué sur les factures' : 'Affiché sur les factures'}>
+              <input type="checkbox" checked={m.active !== false} onChange={(e) => upd(i, { active: e.target.checked })} />
+              <span className="a-toggle__track" aria-hidden="true" />
+            </label>
+            <label className="a-pay__label">
+              <small>Moyen</small>
+              <input value={m.label || ''} maxLength={60} onChange={(e) => upd(i, { label: e.target.value })} placeholder="Ex. Wave" />
+            </label>
+            <label className="a-pay__details">
+              <small>Numéro / précisions</small>
+              <input value={m.details || ''} maxLength={300} onChange={(e) => upd(i, { details: e.target.value })} placeholder="Ex. +221 77 000 00 00" />
+            </label>
+            <div className="a-list__tools">
+              <button type="button" onClick={() => move(i, -1)} disabled={i === 0} aria-label="Monter">
+                <Icon name="chevron-down" size={14} className="flip" />
+              </button>
+              <button type="button" onClick={() => move(i, 1)} disabled={i === list.length - 1} aria-label="Descendre">
+                <Icon name="chevron-down" size={14} />
+              </button>
+              <button type="button" onClick={() => onChange(list.filter((_, k) => k !== i))} aria-label="Supprimer">
+                <Icon name="trash" size={14} />
+              </button>
+            </div>
+          </div>
+        ))}
+      </div>
+      <div className="a-media__btns">
+        {list.length < 12 && (
+          <button type="button" className="a-btn a-btn--ghost a-btn--sm" onClick={() => onChange([...list, { label: '', details: '', active: true }])}>
+            <Icon name="plus" size={16} /> Ajouter un moyen de paiement
+          </button>
+        )}
+        {missing.slice(0, 4).map((n) => (
+          <button key={n} type="button" className="a-chip" onClick={() => onChange([...list, { label: n, details: '', active: true }])}>
+            + {n}
+          </button>
+        ))}
+      </div>
+      {field.hint && <span className="a-hint">{field.hint}</span>}
     </div>
   );
 }

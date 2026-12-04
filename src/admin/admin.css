@@ -1756,3 +1756,93 @@ body.is-admin {
   color: rgba(255, 255, 255, 0.8);
   max-width: 420px;
 }
+
+/* ─── Chiffres clés : option automatique ─── */
+.a-stats__auto {
+  grid-column: 1 / -1;
+  display: flex !important;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.88rem;
+  color: var(--brown-700);
+}
+
+.a-stats__auto input {
+  width: 18px !important;
+  min-height: 0 !important;
+  height: 18px;
+  accent-color: var(--orange-600);
+}
+
+.a-stats input:disabled {
+  background: var(--sand);
+  color: var(--muted);
+}
+
+/* ─── Moyens de paiement ─── */
+.a-pay {
+  display: grid;
+  gap: 0.5rem;
+  margin-bottom: 0.6rem;
+}
+
+.a-pay__row {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  gap: 0.5rem 0.75rem;
+  align-items: end;
+  padding: 0.75rem;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--ivory);
+}
+
+.a-pay__row.is-off {
+  opacity: 0.6;
+}
+
+.a-pay__toggle {
+  align-self: center;
+}
+
+.a-pay__label,
+.a-pay__details {
+  display: grid;
+  gap: 0.2rem;
+}
+
+.a-pay__details {
+  grid-column: 1 / -1;
+}
+
+.a-pay__row .a-list__tools {
+  grid-row: 1;
+  grid-column: 3;
+  align-self: center;
+}
+
+.a-pay small {
+  font-size: 0.78rem;
+  color: var(--muted);
+}
+
+.a-pay input:not([type='checkbox']) {
+  width: 100%;
+  min-height: 42px;
+  padding: 0.5rem 0.75rem;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--white);
+  font-size: 1rem;
+}
+
+@media (min-width: 760px) {
+  .a-pay__row {
+    grid-template-columns: auto 200px 1fr auto;
+  }
+  .a-pay__details,
+  .a-pay__row .a-list__tools {
+    grid-column: auto;
+    grid-row: auto;
+  }
+}

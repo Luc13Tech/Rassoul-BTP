@@ -1,8 +1,13 @@
 {
  "settings": {
   "key": "main",
+  "migrations": [
+   "years-token-v1",
+   "payment-methods-v1"
+  ],
   "company": {
    "name": "RASSOUL BTP Services",
+   "yearsExperience": 5,
    "shortName": "RASSOUL BTP",
    "slogan": {
     "fr": "La lumière dans la construction",
@@ -55,8 +60,8 @@
     "en": "The light in construction"
    },
    "text": {
-    "fr": "Fort de 5 ans d'expertise dans le domaine de la construction, nous sommes spécialistes en rénovation, béton armé et formation aux logiciels de conception architecturale pour former la prochaine génération de professionnels du BTP.",
-    "en": "With 5 years of expertise in construction, we specialise in renovation, reinforced concrete and training in architectural design software to prepare the next generation of building and public works professionals."
+    "fr": "Fort de {annees} ans d'expertise dans le domaine de la construction, nous sommes spécialistes en rénovation, béton armé et formation aux logiciels de conception architecturale pour former la prochaine génération de professionnels du BTP.",
+    "en": "With {annees} years of expertise in construction, we specialise in renovation, reinforced concrete and training in architectural design software to prepare the next generation of building and public works professionals."
    },
    "videoPortrait": {
     "url": "/videos/hero-portrait.mp4",
@@ -105,8 +110,8 @@
     "en": "Our expertise at the service of your projects"
    },
    "body": {
-    "fr": "RASSOUL BTP est une entreprise spécialisée dans le domaine du Bâtiment et des Travaux Publics avec 5 ans d'expérience dans le secteur. Avec une expertise solide et une équipe de professionnels qualifiés, nous réalisons des projets de construction, de rénovation, de béton armé et d'aménagement de haute qualité.",
-    "en": "RASSOUL BTP is a company specialising in building and public works, with 5 years of experience in the sector. With solid expertise and a team of qualified professionals, we deliver high-quality construction, renovation, reinforced concrete and development projects."
+    "fr": "RASSOUL BTP est une entreprise spécialisée dans le domaine du Bâtiment et des Travaux Publics avec {annees} ans d'expérience dans le secteur. Avec une expertise solide et une équipe de professionnels qualifiés, nous réalisons des projets de construction, de rénovation, de béton armé et d'aménagement de haute qualité.",
+    "en": "RASSOUL BTP is a company specialising in building and public works, with {annees} years of experience in the sector. With solid expertise and a team of qualified professionals, we deliver high-quality construction, renovation, reinforced concrete and development projects."
    },
    "sloganText": {
     "fr": "Notre slogan « La lumière dans la construction » reflète notre engagement à éclairer chaque projet avec innovation, précision et expertise. Nous croyons en la puissance de la lumière pour révéler la beauté et la fonctionnalité des espaces que nous créons.",
@@ -175,6 +180,7 @@
     "icon": "users"
    },
    {
+    "kind": "years",
     "value": 5,
     "suffix": "",
     "label": {
@@ -248,8 +254,8 @@
   },
   "footer": {
    "about": {
-    "fr": "Spécialiste en construction depuis 5 ans, rénovation, béton armé et formation aux logiciels de conception architecturale. Nous transformons vos idées en réalités durables et innovantes.",
-    "en": "A construction specialist for 5 years — renovation, reinforced concrete and training in architectural design software. We turn your ideas into lasting, innovative realities."
+    "fr": "Spécialiste en construction depuis {annees} ans, rénovation, béton armé et formation aux logiciels de conception architecturale. Nous transformons vos idées en réalités durables et innovantes.",
+    "en": "A construction specialist for {annees} years — renovation, reinforced concrete and training in architectural design software. We turn your ideas into lasting, innovative realities."
    },
    "copyright": {
     "fr": "Tous droits réservés.",
@@ -265,8 +271,35 @@
     "fr": "30 jours net à réception de facture.",
     "en": "30 days net from receipt of invoice."
    },
+   "paymentMethods": [
+    {
+     "label": "Wave",
+     "details": "",
+     "active": true
+    },
+    {
+     "label": "Orange Money",
+     "details": "",
+     "active": true
+    },
+    {
+     "label": "Mobile Money",
+     "details": "+221 77 439 74 27",
+     "active": true
+    },
+    {
+     "label": "Carte bancaire",
+     "details": "",
+     "active": true
+    },
+    {
+     "label": "Virement bancaire",
+     "details": "",
+     "active": false
+    }
+   ],
    "bankDetails": "",
-   "mobileMoney": "+221 77 439 74 27",
+   "mobileMoney": "",
    "thanks": {
     "fr": "Merci pour votre confiance !",
     "en": "Thank you for your trust!"

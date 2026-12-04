@@ -6,7 +6,7 @@ import { postPublic } from '../lib/api.js';
 import { formatMoney, formatNumber, formatDate } from '../lib/format.js';
 import Icon from '../components/Icon.jsx';
 import { PageHero, Field } from '../components/ui.jsx';
-import { invoiceLabels } from '../lib/invoiceLabels.js';
+import { invoiceLabels, invoiceMethods } from '../lib/invoiceLabels.js';
 
 let uid = 0;
 const newLine = () => ({ id: ++uid, description: '', quantity: '1', unitPrice: '' });
@@ -366,20 +366,18 @@ function InvoiceDoc({ inv, labels, lang }) {
             <strong>{labels.terms} :</strong> {c.paymentTerms}
           </p>
         )}
-        {(c.bankDetails || c.mobileMoney) && (
-          <p>
+        {invoiceMethods(c, labels).length > 0 && (
+          <div className="invoice-doc__methods">
             <strong>{labels.paymentMethods} :</strong>
-            {c.bankDetails && (
-              <span className="invoice-doc__method">
-                • {labels.bank} : {c.bankDetails}
-              </span>
-            )}
-            {c.mobileMoney && (
-              <span className="invoice-doc__method">
-                • {labels.mobileMoney} : {c.mobileMoney}
-              </span>
-            )}
-          </p>
+            <ul>
+              {invoiceMethods(c, labels).map((m) => (
+                <li key={m.label}>
+                  <span className="invoice-doc__method-name">{m.label}</span>
+                  {m.details && <span> — {m.details}</span>}
+                </li>
+              ))}
+            </ul>
+          </div>
         )}
         {c.thanks && <p className="invoice-doc__thanks">{c.thanks}</p>}
         {c.legalMentions && <p className="invoice-doc__legal">{c.legalMentions}</p>}
